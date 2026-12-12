@@ -107,7 +107,7 @@
 
 - **Executive Member** · *DIU Computer Programming Club (CPC)* & **Member** · *DIU Robotics Club*
 - **Competitive Programming** · *Unlock the Algorithm (2023) & Take-Off Problem Solving Contest (2022) at DIU*
-- **Thesis** · *"Predictive Modeling of AI Adoption: A Hybrid Approach" (B.Sc. in CSE, Daffodil International University)*
+- **Thesis** · *"Predictive Modeling of AI Adoption: A Hybrid Approach of SEM & Machine Learning" (B.Sc. in CSE, Daffodil International University)*
 
 ---
 
